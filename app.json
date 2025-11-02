@@ -4,11 +4,11 @@
     "slug": "contador",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/count.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/count.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
@@ -17,14 +17,20 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/count.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.kamukotelogarcia.contador"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/count.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "86a0624d-520f-4da7-8677-3ab7d3383629"
+      }
     }
   }
 }
